@@ -5,7 +5,7 @@
 
 <MudContainer MaxWidth="MaxWidth.Large" Class="mt-6">
 
-    @* Головний банер із покращеним градієнтом *@
+
     <MudPaper Elevation="0" Class="mb-12 rounded-xl overflow-hidden d-flex align-center"
               Style="background: linear-gradient(135deg, #CF63A2 0%, #C19CEE 100%); padding: 60px; min-height: 350px;">
         <div>
@@ -22,7 +22,7 @@
         </div>
     </MudPaper>
 
-    @* Секція популярних товарів *@
+
     <div class="d-flex align-center justify-between mb-6">
         <MudText Typo="Typo.h4" Style="font-weight: 700; color: #424242;">Популярні товари</MudText>
         <MudButton Variant="Variant.Text" Color="Color.Primary" EndIcon="@Icons.Material.Filled.ArrowForward" Href="/catalog">
@@ -30,7 +30,6 @@
         </MudButton>
     </div>
 
-    @* Контейнер для карток *@
     <div class="d-flex flex-wrap justify-start" style="margin: 0 -16px;">
         @foreach (var product in popularProducts)
         {
@@ -45,7 +44,7 @@
 
     protected override void OnInitialized()
     {
-        // Беремо дані з MockData
+
         popularProducts = MockData.Products
             .Where(p => p.IsPopular)
             .Take(8)

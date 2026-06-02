@@ -42,3 +42,4 @@
 /Users/sofiatarasenko/RiderProjects/ZooShop/obj/Debug/net8.0/ZooShop.pdb
 /Users/sofiatarasenko/RiderProjects/ZooShop/obj/Debug/net8.0/ZooShop.genruntimeconfig.cache
 /Users/sofiatarasenko/RiderProjects/ZooShop/obj/Debug/net8.0/ref/ZooShop.dll
+/Users/sofiatarasenko/RiderProjects/ZooShop/obj/Debug/net8.0/ZooShop.sourcelink.json

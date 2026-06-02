@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ZooShop")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7823dbeeabb29413d38b3f99f9e01740db1ec22f")]
 [assembly: System.Reflection.AssemblyProductAttribute("ZooShop")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ZooShop")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
