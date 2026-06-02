@@ -1,0 +1,44 @@
+﻿@inject ZooShop.Components.Services.CartService CartService
+@implements IDisposable
+
+<MudNavMenu Class="mud-width-full">
+    <MudNavLink Href="/" Match="NavLinkMatch.All" Icon="@Icons.Material.Filled.Home" IconColor="Color.Primary">
+        Головна
+    </MudNavLink>
+    <MudNavLink Href="/catalog" Icon="@Icons.Material.Filled.Pets" IconColor="Color.Primary">
+        Каталог
+    </MudNavLink>
+    <MudNavLink Href="/about" Icon="@Icons.Material.Filled.Info" IconColor="Color.Primary">
+        Про нас
+    </MudNavLink>
+    <MudNavLink Href="/cart" Icon="@Icons.Material.Filled.ShoppingCart" IconColor="Color.Primary">
+        <div class="d-flex align-center justify-between width-full">
+            <MudText>Кошик</MudText>
+            @if (cartCount > 0)
+            {
+                <MudChip T="string" Color="Color.Secondary" Size="Size.Small" Class="ml-auto font-weight-bold">@cartCount</MudChip>
+            }
+        </div>
+    </MudNavLink>
+</MudNavMenu>
+
+@code {
+    private int cartCount;
+
+    protected override void OnInitialized()
+    {
+        CartService.OnChange += UpdateCount;
+        cartCount = CartService.GetTotalItems();
+    }
+
+    private void UpdateCount()
+    {
+        cartCount = CartService.GetTotalItems();
+        InvokeAsync(StateHasChanged);
+    }
+
+    public void Dispose()
+    {
+        CartService.OnChange -= UpdateCount;
+    }
+}

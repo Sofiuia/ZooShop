@@ -1,0 +1,281 @@
+{
+  "Files": [
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/obj/Debug/net8.0/scopedcss/projectbundle/ZooShop.bundle.scp.css",
+      "PackagePath": "staticwebassets/ZooShop.bundle.scp.css"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/app.css",
+      "PackagePath": "staticwebassets/app.css"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/bootstrap/bootstrap.min.css",
+      "PackagePath": "staticwebassets/bootstrap/bootstrap.min.css"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/bootstrap/bootstrap.min.css.map",
+      "PackagePath": "staticwebassets/bootstrap/bootstrap.min.css.map"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/favicon.png",
+      "PackagePath": "staticwebassets/favicon.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/1.png",
+      "PackagePath": "staticwebassets/images/1.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/10.png",
+      "PackagePath": "staticwebassets/images/10.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/11.png",
+      "PackagePath": "staticwebassets/images/11.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/12.png",
+      "PackagePath": "staticwebassets/images/12.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/13.png",
+      "PackagePath": "staticwebassets/images/13.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/14.png",
+      "PackagePath": "staticwebassets/images/14.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/15.png",
+      "PackagePath": "staticwebassets/images/15.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/16.png",
+      "PackagePath": "staticwebassets/images/16.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/17.png",
+      "PackagePath": "staticwebassets/images/17.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/18.png",
+      "PackagePath": "staticwebassets/images/18.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/19.png",
+      "PackagePath": "staticwebassets/images/19.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/2.png",
+      "PackagePath": "staticwebassets/images/2.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/20.png",
+      "PackagePath": "staticwebassets/images/20.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/21.png",
+      "PackagePath": "staticwebassets/images/21.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/22.png",
+      "PackagePath": "staticwebassets/images/22.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/23.png",
+      "PackagePath": "staticwebassets/images/23.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/24.png",
+      "PackagePath": "staticwebassets/images/24.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/25.png",
+      "PackagePath": "staticwebassets/images/25.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/26.png",
+      "PackagePath": "staticwebassets/images/26.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/27.png",
+      "PackagePath": "staticwebassets/images/27.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/28.png",
+      "PackagePath": "staticwebassets/images/28.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/29.png",
+      "PackagePath": "staticwebassets/images/29.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/3.png",
+      "PackagePath": "staticwebassets/images/3.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/30.png",
+      "PackagePath": "staticwebassets/images/30.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/31.png",
+      "PackagePath": "staticwebassets/images/31.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/32.png",
+      "PackagePath": "staticwebassets/images/32.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/33.png",
+      "PackagePath": "staticwebassets/images/33.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/34.png",
+      "PackagePath": "staticwebassets/images/34.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/35.png",
+      "PackagePath": "staticwebassets/images/35.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/36.png",
+      "PackagePath": "staticwebassets/images/36.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/37.png",
+      "PackagePath": "staticwebassets/images/37.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/38.png",
+      "PackagePath": "staticwebassets/images/38.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/39.png",
+      "PackagePath": "staticwebassets/images/39.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/4.png",
+      "PackagePath": "staticwebassets/images/4.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/40.png",
+      "PackagePath": "staticwebassets/images/40.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/41.png",
+      "PackagePath": "staticwebassets/images/41.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/42.png",
+      "PackagePath": "staticwebassets/images/42.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/43.png",
+      "PackagePath": "staticwebassets/images/43.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/44.png",
+      "PackagePath": "staticwebassets/images/44.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/45.png",
+      "PackagePath": "staticwebassets/images/45.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/46.png",
+      "PackagePath": "staticwebassets/images/46.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/47.png",
+      "PackagePath": "staticwebassets/images/47.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/48.png",
+      "PackagePath": "staticwebassets/images/48.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/49.png",
+      "PackagePath": "staticwebassets/images/49.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/5.png",
+      "PackagePath": "staticwebassets/images/5.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/50.png",
+      "PackagePath": "staticwebassets/images/50.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/51.png",
+      "PackagePath": "staticwebassets/images/51.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/52.png",
+      "PackagePath": "staticwebassets/images/52.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/53.png",
+      "PackagePath": "staticwebassets/images/53.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/54.png",
+      "PackagePath": "staticwebassets/images/54.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/55.png",
+      "PackagePath": "staticwebassets/images/55.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/56.png",
+      "PackagePath": "staticwebassets/images/56.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/57.png",
+      "PackagePath": "staticwebassets/images/57.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/58.png",
+      "PackagePath": "staticwebassets/images/58.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/59.png",
+      "PackagePath": "staticwebassets/images/59.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/6.png",
+      "PackagePath": "staticwebassets/images/6.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/60.png",
+      "PackagePath": "staticwebassets/images/60.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/7.png",
+      "PackagePath": "staticwebassets/images/7.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/8.png",
+      "PackagePath": "staticwebassets/images/8.png"
+    },
+    {
+      "Id": "/Users/sofiatarasenko/RiderProjects/ZooShop/wwwroot/images/9.png",
+      "PackagePath": "staticwebassets/images/9.png"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.ZooShop.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.build.ZooShop.props",
+      "PackagePath": "build\\ZooShop.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.ZooShop.props",
+      "PackagePath": "buildMultiTargeting\\ZooShop.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.ZooShop.props",
+      "PackagePath": "buildTransitive\\ZooShop.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

@@ -1,0 +1,55 @@
+﻿@inherits LayoutComponentBase
+
+@* Підключаємо нашу кастомну тему *@
+<MudThemeProvider Theme="_currentTheme" />
+<MudDialogProvider />
+<MudSnackbarProvider />
+
+<MudLayout>
+    @* Шапка сайту з градієнтом під твій банер *@
+    <MudAppBar Elevation="1" Style="background: linear-gradient(90deg, #6200EE 0%, #9C27B0 100%); color: white;">
+        <MudIconButton Icon="@Icons.Material.Filled.Menu" Color="Color.Inherit" Edge="Edge.Start" OnClick="@((e) => DrawerToggle())" />
+        <MudText Typo="Typo.h5" Class="ml-3" Style="font-weight: 500;">ZooShop</MudText>
+        <MudSpacer />
+        <MudText Typo="Typo.body2" Class="mr-4" Style="opacity: 0.9;">Одеса • Доставка по Україні</MudText>
+    </MudAppBar>
+
+    @* Бокове меню *@
+    <MudDrawer @bind-Open="_drawerOpen" Elevation="1" ClipMode="DrawerClipMode.Always">
+        <MudDrawerHeader Class="pa-4">
+            <MudText Typo="Typo.h6" Style="color: #9C27B0; font-weight: bold;">Меню</MudText>
+        </MudDrawerHeader>
+        <NavMenu />
+    </MudDrawer>
+
+    @* Основний контент *@
+    <MudMainContent>
+        <MudContainer MaxWidth="MaxWidth.Large" Class="my-6">
+            @Body
+        </MudContainer>
+    </MudMainContent>
+</MudLayout>
+
+@code {
+    private bool _drawerOpen = true;
+
+    private void DrawerToggle()
+    {
+        _drawerOpen = !_drawerOpen;
+    }
+
+    // Створюємо рожево-фіолетову палітру кольорів
+    private MudTheme _currentTheme = new MudTheme()
+    {
+        PaletteLight = new PaletteLight()
+        {
+            Primary = "#9C27B0",          // Фіолетовий (основні елементи, текст, лінки)
+            Secondary = "#E91E63",        // Рожевий хот-пінк (акценти, бейджі)
+            Success = "#4CAF50",
+            AppbarBackground = "#6200EE", // Фулбек колір шапки
+            Background = "#FBF9FC",       // Ніжно-рожевий відтінок білого для фону сайту
+            DrawerBackground = "#FFFFFF",
+            ActionDefault = "#9C27B0"
+        }
+    };
+}

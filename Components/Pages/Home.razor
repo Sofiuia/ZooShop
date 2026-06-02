@@ -1,0 +1,54 @@
+﻿@page "/"
+@using ZooShop.Components.Shared
+@using ZooShop.Components.Data
+@rendermode RenderMode.InteractiveServer
+
+<MudContainer MaxWidth="MaxWidth.Large" Class="mt-6">
+
+    @* Головний банер із покращеним градієнтом *@
+    <MudPaper Elevation="0" Class="mb-12 rounded-xl overflow-hidden d-flex align-center"
+              Style="background: linear-gradient(135deg, #CF63A2 0%, #C19CEE 100%); padding: 60px; min-height: 350px;">
+        <div>
+            <MudText Typo="Typo.h2" Class="mb-4" Style="color: white; font-weight: 800; letter-spacing: -1px;">
+                Турбота про ваших улюбленців
+            </MudText>
+            <MudText Typo="Typo.h5" Class="mb-8" Style="color: rgba(255,255,255,0.9); font-weight: 400; max-width: 600px;">
+                Найкращі товари для собак, котів та інших хвостатих друзів з доставкою по всій Україні.
+            </MudText>
+            <MudButton Variant="Variant.Filled" Color="Color.Secondary" Size="Size.Large"
+                       Href="/catalog" Style="padding: 12px 40px; border-radius: 12px; font-weight: bold; font-size: 1.1rem; text-transform: none;">
+                Перейти до каталогу
+            </MudButton>
+        </div>
+    </MudPaper>
+
+    @* Секція популярних товарів *@
+    <div class="d-flex align-center justify-between mb-6">
+        <MudText Typo="Typo.h4" Style="font-weight: 700; color: #424242;">Популярні товари</MudText>
+        <MudButton Variant="Variant.Text" Color="Color.Primary" EndIcon="@Icons.Material.Filled.ArrowForward" Href="/catalog">
+            Дивитись всі
+        </MudButton>
+    </div>
+
+    @* Контейнер для карток *@
+    <div class="d-flex flex-wrap justify-start" style="margin: 0 -16px;">
+        @foreach (var product in popularProducts)
+        {
+            <ProductCart Product="product" />
+        }
+    </div>
+
+</MudContainer>
+
+@code {
+    private List<Product> popularProducts = new();
+
+    protected override void OnInitialized()
+    {
+        // Беремо дані з MockData
+        popularProducts = MockData.Products
+            .Where(p => p.IsPopular)
+            .Take(8)
+            .ToList();
+    }
+}

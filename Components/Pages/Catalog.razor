@@ -1,0 +1,56 @@
+@page "/catalog"
+@rendermode RenderMode.InteractiveServer
+
+<MudContainer MaxWidth="MaxWidth.Large" Class="mt-6">
+    <MudText Typo="Typo.h3" Class="mb-8 text-center" Color="Color.Primary">
+         Каталог товарів
+    </MudText>
+
+    <div class="d-flex justify-center mb-10">
+        <MudButtonGroup Color="Color.Primary" Variant="Variant.Outlined" Size="Size.Medium">
+            <MudButton OnClick="@(() => FilterCategory("Всі"))" 
+                       Color="@(selectedCategory == "Всі" ? Color.Primary : Color.Default)">
+                Всі товари
+            </MudButton>
+            <MudButton OnClick="@(() => FilterCategory("Корми"))" 
+                       Color="@(selectedCategory == "Корми" ? Color.Primary : Color.Default)">
+                Корми
+            </MudButton>
+            <MudButton OnClick="@(() => FilterCategory("Іграшки"))" 
+                       Color="@(selectedCategory == "Іграшки" ? Color.Primary : Color.Default)">
+                Іграшки
+            </MudButton>
+            <MudButton OnClick="@(() => FilterCategory("Аксесуари"))" 
+                       Color="@(selectedCategory == "Аксесуари" ? Color.Primary : Color.Default)">
+                Аксесуари
+            </MudButton>
+        </MudButtonGroup>
+    </div>
+
+    <div class="d-flex flex-wrap justify-center gap-4">
+        @foreach (var item in filteredProducts)
+        {
+            <ProductCart Product="item" />
+        }
+    </div>
+
+    @if (!filteredProducts.Any())
+    {
+        <MudText Typo="Typo.h6" Color="Color.Secondary" Align="Align.Center" Class="mt-12">
+            Товарів у цій категорії поки немає 
+        </MudText>
+    }
+</MudContainer>
+
+@code {
+    private string selectedCategory = "Всі";
+
+    private List<Product> filteredProducts => selectedCategory == "Всі"
+        ? MockData.Products
+        : MockData.Products.Where(p => p.Category == selectedCategory).ToList();
+
+    private void FilterCategory(string category)
+    {
+        selectedCategory = category;
+    }
+}

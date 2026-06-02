@@ -1,0 +1,39 @@
+@page "/cart"
+@inject CartService CartService
+
+<PageTitle>ZooShop - Кошик</PageTitle>
+
+<MudContainer MaxWidth="MaxWidth.Large" Class="mt-4">
+    <MudText Typo="Typo.h3" Class="mb-8">🛒 Ваш кошик</MudText>
+
+    @if (!CartService.GetItems().Any())
+    {
+        <MudText Typo="Typo.h5">Кошик порожній </MudText>
+    }
+    else
+    {
+        <MudTable Items="CartService.GetItems()">
+            <HeaderContent>
+                <MudTh>Товар</MudTh>
+                <MudTh>Кількість</MudTh>
+                <MudTh>Ціна</MudTh>
+                <MudTh></MudTh>
+            </HeaderContent>
+            <RowTemplate>
+                <MudTd>@context.Product.Name</MudTd>
+                <MudTd>
+                    <MudButton Size="Size.Small" OnClick="@(() => CartService.DecreaseQuantity(context.Product))">-</MudButton>
+                    @context.Quantity
+                    <MudButton Size="Size.Small" OnClick="@(() => CartService.AddItem(context.Product))">+</MudButton>
+                </MudTd>
+                <MudTd>@($"{context.Product.Price * context.Quantity:C}")</MudTd>
+                <MudTd>
+                    <MudButton Color="Color.Error" OnClick="@(() => CartService.RemoveFromCart(context.Product))">Видалити</MudButton>
+                </MudTd>
+            </RowTemplate>
+        </MudTable>
+
+        <MudText Typo="Typo.h6" Class="mt-4">Загальна сума: @($"{CartService.GetTotalPrice():C}")</MudText>
+        <MudButton Color="Color.Error" Class="mt-2" OnClick="@(() => CartService.ClearCart())">Очистити кошик</MudButton>
+    }
+</MudContainer>
